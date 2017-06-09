@@ -33,6 +33,7 @@ Setup: Remove all babies I created for previous testing
 * Alexa, Tell Newbie Log to remove baby Jamie
 Check for no records for my account in DB
 
-Request | Response
---- | --- | ---
-Alexa, launch Newbie Log. Cancel | Say: You can ask Newbie Log to track information about your baby. To begin, say Add baby or say help to find out what else you can do.
+
+| Request | Response |
+| --- | --- | --- |
+| Alexa, launch Newbie Log. Cancel | Say: You can ask Newbie Log to track information about your baby. To begin, say Add baby or say help to find out what else you can do. |
