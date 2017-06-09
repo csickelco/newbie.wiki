@@ -43,3 +43,13 @@ Check for no records for my account in DB
 | Alexa, Tell Newbie Log to add baby. UK. Central. I dont know. Apple. Boy. Blahblahblah. Soda Pop. John. skip | Say: Added baby boy John. You can now begin adding his feeds, diapers, activities, sleep, and weight. |
 |  Alexa, Tell Newbie Log to add baby. Pacific. Girl. Jamie. June first twenty twenty | Say: Baby’s birthdate cannot be in the future |
 | Alexa, Tell Newbie Log to Add baby. Eastern. girl. Natalie. June first twenty sixteen | Say: Added baby girl Natalie. You can now begin adding her feeds, diapers, activities, sleep, and weight. |
+| Alexa, Tell Newbie Log to Add activity bath time | Say: Added activity bath time for Natalie |
+| Alexa, Tell Newbie Log to Add activity reading for Nathan | Say: Added activity reading for Nathan |
+| Alexa, Tell Newbie Log to Add activity visiting grandma for Natalie | Say: Added activity visiting grandma for Natalie |
+| Alexa, Tell Newbie Log to Add activity |  |
+| Alexa, Tell Newbie Log to Add activity for Alex  |
+| Alexa, Tell Newbie Log to Add diaper |  |
+| Alexa, Tell Newbie Log to Add wet diaper | Added wet diaper for Natalie. Today, she’s had 1 wet diaper and 0 dirty diapers. |
+| Alexa, Tell Newbie Log to Add dirty diaper for Nathan | Added dirty diaper for Nathan. Today, he’s had 0 wet and 1 dirty diaper. |
+| Alexa, Tell Newbie Log to Add wet and dirty diaper for Natalie | Added wet and dirty diaper for Natalie. Today, she’s had 2 wet and 1 dirty diaper. |
+| Alexa, Tell Newbie Log to Add unknown diaper | |
