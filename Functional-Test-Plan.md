@@ -23,3 +23,16 @@
 * Alexa, tell Newbie Log to remove diaper
 * Alexa, tell Newbie Log To remove baby
 
+# Full Test
+
+Setup: Remove all babies I created for previous testing
+* Alexa, Tell Newbie Log to remove baby Natalie
+* Alexa, Tell Newbie Log to remove baby Nathan
+* Alexa, Tell Newbie Log to remove baby Trudy
+* Alexa, Tell Newbie Log to remove baby John
+* Alexa, Tell Newbie Log to remove baby Jamie
+Check for no records for my account in DB
+
+Request | Response
+--- | --- | ---
+Alexa, launch Newbie Log. Cancel | Say: You can ask Newbie Log to track information about your baby. To begin, say Add baby or say help to find out what else you can do.
