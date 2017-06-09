@@ -53,3 +53,14 @@ Check for no records for my account in DB
 | Alexa, Tell Newbie Log to Add dirty diaper for Nathan | Added dirty diaper for Nathan. Today, he’s had 0 wet and 1 dirty diaper. |
 | Alexa, Tell Newbie Log to Add wet and dirty diaper for Natalie | Added wet and dirty diaper for Natalie. Today, she’s had 2 wet and 1 dirty diaper. |
 | Alexa, Tell Newbie Log to Add unknown diaper | |
+| Alexa, Ask Newbie Log, When did Natalie last eat? | No feeds have been recorded for Natalie |
+| Alexa, Tell Newbie Log to Add 5 ounce feed | Added 5 ounce feed for Natalie. Today, she’s had 5 ounces over 1 feed. |
+| Alexa, Tell Newbie Log to Add 4 ounce bottle for Natalie | Added 4 ounce feed for Natalie. Today, she’s had 9 ounces over 2 feeds. |
+| Alexa, Tell Newbie Log to Add 6 ounce bottle for Nathan | Added 6 ounce bottle for Nathan. Today, he’s had 6 ounces over 1 feed. |
+| Alexa, Tell Newbie Log to When did Natalie last eat? | Natalie last ate 4 ounces <2> minutes ago |
+| Alexa, Ask Newbie Log When did baby last eat? | Natalie last ate 4 ounces <2> minutes ago |
+| Alexa, Ask Newbie Log When did Nathan last eat? | Nathan last ate 6 ounces <2> minutes ago |
+| Alexa, Tell Newbie Log to Add feed for Natalie | Added feed for Natalie. Today, she’s eaten 3 times including 2 feeds for a total of 9 ounces |
+| Alexa, Ask Newbie Log When did Natalie last eat? | Natalie last ate <2> minutes ago |
+| Alexa, Tell Newbie Log to Add 5 and a half ounce feed |  |
+
