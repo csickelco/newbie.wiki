@@ -15,13 +15,15 @@
 * Alexa, tell Newbie Log that baby woke up
 * Alexa, ask Newbie Log how long has baby been awake?
 * Alexa, tell Newbie Log to add activity reading
+* Alexa, tell Newbie Log to add word mama
+* Alexa, ask Newbie Log how many words does baby know?
 * Alexa, ask Newbie Log for a weekly summary
 * Alexa, ask Newbie Log for a daily summary 
 * Alexa, tell Newbie Log to remove activity
 * Alexa, tell Newbie Log to remove weight
 * Alexa, tell Newbie Log to remove bottle
 * Alexa, tell Newbie Log to remove diaper
-* Alexa, tell Newbie Log To remove baby
+* Alexa, tell Newbie Log to remove baby
 
 # Full Test
 
@@ -121,5 +123,4 @@ Check for no records for my account in DB
 | Alexa, Tell Newbie Log to remove sleep | |
 | Alexa, Tell Newbie Log to Remove bottle | |
 | Alexa, Tell Newbie Log to remove diaper | |
-
 
