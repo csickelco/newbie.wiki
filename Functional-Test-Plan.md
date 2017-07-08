@@ -36,9 +36,14 @@ Setup: Remove all babies I created for previous testing
 Check for no records for my account in DB
 
 
+## Launch
 | Request | Response |
 | ------- | -------- |
 | Alexa, launch Newbie Log. Cancel | Say: You can ask Newbie Log to track information about your baby. To begin, say Add baby or say help to find out what else you can do. |
+
+## Add Baby
+| Request | Response |
+| ------- | -------- |
 | Alexa, Tell Newbie Log to add baby. Mountain. yes. Boy. Nathan. October first twenty fifteen | Say: Added baby boy Nathan. You can now begin adding his feeds, diapers, activities, sleep, and weight., DB: NEWBIE.BABY.timezone = Denver |
 | Alexa, Tell Newbie Log to add baby. Mountain. no. Boy. Skip. skip | Say: Added baby boy. You can now begin adding his feeds, diapers, activities, sleep, and weight. DB: NEWBIE.BABY.timezone = Phoenix |
 | Alexa, Tell Newbie Log to add baby. Eastern. Girl. Trudy. skip | Say: Added baby girl Trudy. You can now begin adding her feeds, diapers, activities, sleep, and weight. DB: NEWBIE.BABY.birthdate = null |
