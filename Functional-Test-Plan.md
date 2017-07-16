@@ -66,7 +66,9 @@ Check for no records for my account in DB
 | Alexa, Tell Newbie Log to Add word | |
 | Alexa, Tell Newbie Log to Add word for Alex |
 | Alexa, Tell Newbie Log to Add word dog | |
-| Alexa, Tell Newbie Log to Add word dog for Alex |
+| Alexa, Tell Newbie Log to Add word dog for Alex | |
+| Alexa, Tell Newbie Log to Add word | |
+| Alexa, Tell Newbie Log to Add word alsdfmsx| |
 
 ## Diapers
 | Request | Response |
