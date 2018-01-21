@@ -42,10 +42,10 @@ Check for no records for my account in DB
 | ------- | -------- |
 | Alexa, Tell Newbie Log to Add word | |
 | Alexa, Tell Newbie Log to Add word for Alex |
-| Alexa, Tell Newbie Log to Add word dog | |
-| Alexa, Tell Newbie Log to Add word dog for Alex | |
-| Alexa, Tell Newbie Log to Add word | |
-| Alexa, Tell Newbie Log to Add word alsdfmsx| |
+| Alexa, Tell Newbie Log to Add word book | Added word book for Natalie. This is her first word.|
+| Alexa, Tell Newbie Log to Add word book for Alex | |
+| Alexa, Tell Newbie Log to Add word mama for Nathan| Added word mama for Nathan. This is his first word.|
+| Alexa, Tell Newbie Log to Add word dad | Added word dad for Natalie. She now knows two words.|
 
 ## Diapers
 | Request | Response |
@@ -54,7 +54,7 @@ Check for no records for my account in DB
 | Alexa, Tell Newbie Log to Add wet diaper | Added wet diaper for Natalie. Today, she’s had 1 wet diaper and 0 dirty diapers. |
 | Alexa, Tell Newbie Log to Add dirty diaper for Nathan | Added dirty diaper for Nathan. Today, he’s had 0 wet and 1 dirty diaper. |
 | Alexa, Tell Newbie Log to Add wet and dirty diaper for Natalie | Added wet and dirty diaper for Natalie. Today, she’s had 2 wet and 1 dirty diaper. |
-| Alexa, Tell Newbie Log to Add unknown diaper | |
+| Alexa, Tell Newbie Log to Add unknown diaper | Added diaper for Natalie |
 
 ## Feeds
 | Request | Response |
@@ -62,8 +62,8 @@ Check for no records for my account in DB
 | Alexa, Ask Newbie Log, When did Natalie last eat? | No feeds have been recorded for Natalie |
 | Alexa, Tell Newbie Log to Add 5 ounce feed | Added 5 ounce feed for Natalie. Today, she’s had 5 ounces over 1 feed. |
 | Alexa, Tell Newbie Log to Add 4 ounce bottle for Natalie | Added 4 ounce feed for Natalie. Today, she’s had 9 ounces over 2 feeds. |
-| Alexa, Tell Newbie Log to Add 6 ounce bottle for Nathan | Added 6 ounce bottle for Nathan. Today, he’s had 6 ounces over 1 feed. |
-| Alexa, Tell Newbie Log to When did Natalie last eat? | Natalie last ate 4 ounces <2> minutes ago |
+| Alexa, Tell Newbie Log to Add 6 ounce bottle for Nathan | Added 6 ounce bottle for Nathan. Today, he has eaten 6 ounces over 1 feed. |
+| Alexa, Ask Newbie Log When did Natalie last eat? | Natalie last ate 4 ounces <2> minutes ago |
 | Alexa, Ask Newbie Log When did baby last eat? | Natalie last ate 4 ounces <2> minutes ago |
 | Alexa, Ask Newbie Log When did Nathan last eat? | Nathan last ate 6 ounces <2> minutes ago |
 | Alexa, Tell Newbie Log to Add feed for Natalie | Added feed for Natalie. Today, she’s eaten 3 times including 2 feeds for a total of 9 ounces |
@@ -73,14 +73,14 @@ Check for no records for my account in DB
 ## Sleep
 | Request | Response |
 | ------- | -------- |
-| Alexa, Ask Newbie Log How long has Natalie been awake? | No sleep recorded for Natalie |
+| Alexa, Ask Newbie Log How long has Natalie been awake? | No sleep has been recorded for Natalie |
 | Alexa, Tell Newbie Log that Natalie is sleeping | Recording sleep for Natalie |
 | Alexa, Tell Newbie Log that Nathan is sleeping | Recording sleep for Nathan |
-| Alexa, Tell Newbie Log that Natalie woke up | Recorded <2> minutes of sleep for Natalie from <8> AM to <8 oh 2 am> |
+| Alexa, Tell Newbie Log that Natalie woke up | Recorded <2> minutes of sleep from <8> AM to <8 oh 2 am> for Natalie |
 | Alexa, Tell Newbie Log that Baby is sleeping | Recording sleep for Natalie |
 | Alexa, Tell Newbie Log that Baby woke up | Recorded <2> minutes of sleep for Natalie from <8> AM to <8 oh 2 am>  |
 | Alexa, Ask Newbie Log How long has baby been awake | Natalie has been awake for <2> minutes |
-| Alexa, Tell Newbie Log that Nathan woke up | Recorded <2> minutes of sleep for Nathan from <8> AM to <8 oh 2 am> |
+| Alexa, Tell Newbie Log that Nathan woke up | Recorded <2> minutes of sleep from <8> AM to <8 oh 2 am> for Nathan |
 | Alexa, Tell Newbie Log that Natalie is sleeping | Recording sleep for Natalie |
 | Alexa, Ask Newbie Log How long has Natalie been awake | Natalie is still sleeping |
 | Alexa, Tell Newbie Log that Natalie woke up | Recorded <2> minutes of sleep for Natalie from <8> AM to <8 oh 2 am> |
@@ -91,7 +91,7 @@ Check for no records for my account in DB
 | Alexa, Tell Newbie Log to Add weight | |
 | Alexa, Tell Newbie Log to Add weight 12 pounds 4 ounces | Added weight 12 pounds 4 ounces for Natalie |
 | Alexa, Tell Newbie Log to Add weight 13 pounds 2 ounces for Nathan | Added weight 13 pounds 2 ounces for Nathan |
-| Alexa, Tell Newbie Log to Add weight 15 pounds | Added weight 15 pounds for Natalie |
+| Alexa, Tell Newbie Log to Add weight 22 pounds | Added weight 22 pounds 0 ounces for Natalie |
 | Alexa, Tell Newbie Log to Add weight 16 and a half pounds | |
 
 ## Summaries
@@ -101,49 +101,29 @@ Check for no records for my account in DB
 | Alexa, Ask Newbie Log For a daily summary | |
 | Alexa, Ask Newbie Log For a daily summary for Nathan | |
 | Alexa, Ask Newbie Log For a weekly summary | |
+| Alexa, Ask Newbie Log For a weekly summary for Nathan | |
 
 ## Removals
 | Request | Response |
 | ------- | -------- |
 | Alexa, Tell Newbie Log Remove activity | Removed activity visiting grandma for Natalie |
 | Alexa, Tell Newbie Log Remove activity for Nathan | Removed activity reading for Nathan |
-| Alexa, Tell Newbie Log Remove activity for Nathan | |
+| Alexa, Tell Newbie Log Remove activity for Nathan | No previous activity entries recorded for Nathan |
 | Alexa, Tell Newbie Log Remove diaper | Removed wet and dirty diaper for Natalie |
 | Alexa, Tell Newbie Log Remove diaper for Nathan | Removed dirty diaper for Nathan |
-| Alexa, Tell Newbie Log Remove diaper for Nathan | |
+| Alexa, Tell Newbie Log Remove diaper for Nathan | No previous diaper entries recorded for Nathan |
 | Alexa, Tell Newbie Log Remove feed | Removed 4 ounce feed for Natalie |
 | Alexa, Tell Newbie Log Remove feed for Nathan | Removed 6 ounce feed for Nathan |
-| Alexa, Tell Newbie Log Remove feed for Nathan | |
-| Alexa, Tell Newbie Log Remove sleep | |
-| Alexa, Tell Newbie Log Remove sleep for Nathan | |
-| Alexa, Tell Newbie Log Remove sleep for Nathan | |
+| Alexa, Tell Newbie Log Remove feed for Nathan | No previous feed entries recorded for Nathan |
+| Alexa, Tell Newbie Log Remove sleep | Removed last sleep entry for Natalie  |
+| Alexa, Tell Newbie Log Remove sleep for Nathan | Removed last sleep entry for Nathan |
+| Alexa, Tell Newbie Log Remove sleep for Nathan | No previous sleep entries recorded for Nathan |
 | Alexa, Tell Newbie Log Remove weight | Removed weight 16 pounds for Natalie |
 | Alexa, Tell Newbie Log Remove weight for Nathan | Removed weight 13 pounds 2 ounces for Nathan |
 | Alexa, Ask Newbie Log For a daily summary | |
 | Alexa, Ask Newbie Log For a weekly summary | |
-| Alexa, Tell Newbie Log to remove baby Laura. Yes. | [Error] |
-| Alexa, Tell Newbie Log to remove baby Nathan. No. | [Cancelling Request] |
-| Alexa, Tell Newbie Log to remove baby Nathan. Yes | DB: No records in any table for Nathan |
+| Alexa, Tell Newbie Log to remove baby Laura. Yes. | Cannot remove baby Laura, no data exists for this baby. |
+| Alexa, Tell Newbie Log to remove baby Nathan. No. | Ok, cancelling delete request |
+| Alexa, Tell Newbie Log to remove baby Nathan. Yes | Removed all data for baby Nathan. DB: No records in any table for Nathan |
 | Alexa, Tell Newbie Log to remove baby | |
 | Alexa, Tell Newbie Log to remove baby Soda Pop | |
-
-## Misc
-| Request | Response |
-| ------- | -------- |
-| ... Delete any other baby data for user prior to this step | |
-| Alexa, Tell Newbie Log to add baby. Mountain. no. Boy. Skip. skip. | Added baby boy. You can now begin adding his feeds, diapers, activities, sleep, and weight. |
-| Alexa, Tell Newbie Log to Add activity bath time | Added activity bath time for baby |
-| Alexa, Tell Newbie Log to Add dirty diaper | Added dirty diaper for baby. Today, he’s had 0 wet and 1 dirty diaper. |
-| Alexa, Tell Newbie Log to Add 6 ounce bottle | Added 6 ounce bottle for baby. Today, he’s had 6 ounces over 1 feed. |
-| Alexa, Ask Newbie Log When did baby last eat? | Baby last ate 6 ounces <2> minutes ago |
-| Alexa, Tell Newbie Log that baby is sleeping | Recording sleep for baby |
-| Alexa, Ask Newbie Log How long has baby been awake | Baby is still sleeping |
-| Alexa, Tell Newbie Log that Baby woke up | Recorded <2> minutes of sleep for baby from <8> AM to <8 oh 2 am> |
-| Alexa, Ask Newbie Log How long has baby been awake | |
-| Alexa, Tell Newbie Log to Add weight fourteen pounds five ounces | |
-| Alexa, Ask Newbie Log for a daily summary | |
-| Alexa, Ask Newbie Log for a weekly summary | |
-| Alexa, Tell Newbie Log to remove weight | |
-| Alexa, Tell Newbie Log to remove sleep | |
-| Alexa, Tell Newbie Log to Remove bottle | |
-| Alexa, Tell Newbie Log to remove diaper | |
