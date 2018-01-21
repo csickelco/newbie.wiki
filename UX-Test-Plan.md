@@ -1,9 +1,11 @@
 # Quick Test
+* Launch Newbie Log. Help.
 * Tell Newbie Log To add baby
 * Tell Newbie Log To add weight twelve pounds five ounces
 * Tell Newbie Log To remove weight
 * Tell Newbie Log To add wet diaper
 * Tell Newbie Log To remove diaper
+* Tell Newbie Log to add word book
 * Tell Newbie Log To add activity reading
 * Tell Newbie Log To remove activIty
 * Tell Newbie Log To add five ounce bottle
