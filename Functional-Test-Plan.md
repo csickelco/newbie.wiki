@@ -15,16 +15,18 @@ Check for no records for my account in DB
 | Request | Response |
 | ------- | -------- |
 | Alexa, launch Newbie Log. Cancel | Say: You can ask Newbie Log to track information about your baby. To begin, say Add baby or say help to find out what else you can do. |
+| Alexa, launch Newbie Log. Help | Say: You can ask Newbie Log to track information about your baby. To begin, say Add baby or say help to find out what else you can do. ... <A sample set of all commands> |
+| Alexa, launch Newbie Log. Add baby.  Mountain. yes. Boy. Nathan. October first twenty fifteen | Say: You can ask Newbie Log to track information about your baby. To begin, say Add baby or say help to find out what else you can do. ... Added baby boy Nathan. You can now begin adding his feeds, diapers, activities, sleep, weight, and words., DB: NEWBIE.BABY.timezone = Denver |
 
 ## Add Baby
 | Request | Response |
 | ------- | -------- |
-| Alexa, Tell Newbie Log to add baby. Mountain. yes. Boy. Nathan. October first twenty fifteen | Say: Added baby boy Nathan. You can now begin adding his feeds, diapers, activities, sleep, and weight., DB: NEWBIE.BABY.timezone = Denver |
-| Alexa, Tell Newbie Log to add baby. Mountain. no. Boy. Skip. skip | Say: Added baby boy. You can now begin adding his feeds, diapers, activities, sleep, and weight. DB: NEWBIE.BABY.timezone = Phoenix |
-| Alexa, Tell Newbie Log to add baby. Eastern. Girl. Trudy. skip | Say: Added baby girl Trudy. You can now begin adding her feeds, diapers, activities, sleep, and weight. DB: NEWBIE.BABY.birthdate = null |
-| Alexa, Tell Newbie Log to add baby. UK. Central. I dont know. Apple. Boy. Blahblahblah. Soda Pop. John. skip | Say: Added baby boy John. You can now begin adding his feeds, diapers, activities, sleep, and weight. |
+| Alexa, Tell Newbie Log to add baby. Mountain. no. Boy. Skip. skip | Say: Added baby boy. You can now begin adding his feeds, diapers, activities, sleep, weight, and words. DB: NEWBIE.BABY.timezone = Phoenix |
+| Alexa, Tell Newbie Log to add baby. Eastern. Girl. Trudy. skip | Say: Added baby girl Trudy. You can now begin adding her feeds, diapers, activities, sleep, weight, and words. DB: NEWBIE.BABY.birthdate = null |
+| Alexa, Tell Newbie Log to add baby. UK. Central. I dont know. Apple. Boy. Blahblahblah. Soda Pop. John. skip | Say: Added baby boy John. You can now begin adding his feeds, diapers, activities, sleep, weight, and words. |
 |  Alexa, Tell Newbie Log to add baby. Pacific. Girl. Jamie. June first twenty twenty | Say: Baby’s birthdate cannot be in the future |
-| Alexa, Tell Newbie Log to Add baby. Eastern. girl. Natalie. June first twenty sixteen | Say: Added baby girl Natalie. You can now begin adding her feeds, diapers, activities, sleep, and weight. |
+| Alexa, Tell Newbie Log to Add baby. Eastern. girl. Natalie. June first twenty sixteen | Say: Added baby girl Natalie. You can now begin adding her feeds, diapers, activities, sleep, weight, and words. |
+| Alexa, Tell Newbie Log to Add baby. Eastern. girl. Can | Say: Ok, cancelling add baby request. |
 
 ## Activities
 | Request | Response |
